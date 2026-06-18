@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="header__title">Student Registration Form</h1>
+      <p class="header__subtitle">College of Computing &amp; Information Technology</p>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <section class="intro">
+        <h2 class="intro__heading">Welcome</h2>
+        <p class="intro__text">
+          Please complete the form below to register as a student. All fields marked with
+          <span class="required-mark">*</span> are required. Ensure your information is accurate
+          before submitting — it will be used for official academic records.
+        </p>
+      </section>
+
+      <section class="form-card">
+        <form class="registration-form" action="#" method="post">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Student Full Name <span class="required-mark">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="fatherName">Father Name <span class="required-mark">*</span></label>
+              <input type="text" id="fatherName" name="fatherName" placeholder="Enter father's name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span class="required-mark">*</span></label>
+              <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required-mark">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+92 300 1234567" pattern="[0-9+\s\-()]{10,15}" required>
+            </div>
+
+            <div class="form-group">
+              <label for="dob">Date of Birth <span class="required-mark">*</span></label>
+              <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+              <label>Gender <span class="required-mark">*</span></label>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="gender" value="male" required>
+                  <span class="radio-custom"></span>
+                  Male
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="gender" value="female">
+                  <span class="radio-custom"></span>
+                  Female
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="department">Department <span class="required-mark">*</span></label>
+              <select id="department" name="department" required>
+                <option value="" disabled selected>Select department</option>
+                <option value="computer-science">Computer Science</option>
+                <option value="information-technology">Information Technology</option>
+                <option value="software-engineering">Software Engineering</option>
+                <option value="data-science">Data Science</option>
+                <option value="cyber-security">Cyber Security</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="semester">Semester <span class="required-mark">*</span></label>
+              <select id="semester" name="semester" required>
+                <option value="" disabled selected>Select semester</option>
+                <option value="1">1st Semester</option>
+                <option value="2">2nd Semester</option>
+                <option value="3">3rd Semester</option>
+                <option value="4">4th Semester</option>
+                <option value="5">5th Semester</option>
+                <option value="6">6th Semester</option>
+                <option value="7">7th Semester</option>
+                <option value="8">8th Semester</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group--full">
+              <label for="address">Address <span class="required-mark">*</span></label>
+              <textarea id="address" name="address" rows="4" placeholder="Enter your complete address" required></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Submit Registration</button>
+            <button type="reset" class="btn btn--secondary">Reset Form</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <div class="footer__item">
+        <span class="footer__label">Student Name</span>
+        <span class="footer__value">Your Name Here</span>
+      </div>
+      <div class="footer__item">
+        <span class="footer__label">Course</span>
+        <span class="footer__value">CS1261 Application of ICT</span>
+      </div>
+      <div class="footer__item">
+        <span class="footer__label">Project Title</span>
+        <span class="footer__value">Student Registration Form</span>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Student Registration Project. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
